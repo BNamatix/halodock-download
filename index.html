@@ -68,10 +68,11 @@ h3{font-size:20px;margin:0 0 8px}
 .switcher button{color:inherit;background:#15192b66;text-align:start;padding:7px;font-size:11px}
 .mini{display:block;height:53px;border:1px solid #72769e;border-radius:5px;margin-bottom:6px;background:linear-gradient(90deg,transparent 46%,#3a496a 47% 49%,transparent 50%),repeating-linear-gradient(#232d49 0 8px,#344566 8px 9px)}
 .mini.alt{background:repeating-linear-gradient(0deg,#28334c 0 7px,#515e83 7px 8px)}
-.desktop[data-theme=graphite] .dock{background:linear-gradient(#5c595e,#26262e);border-color:#aaa3a9;inset-block-end:23px}
+.desktop[data-theme=graphite] .dock{background:transparent;border-color:transparent;box-shadow:none;isolation:isolate;inset-block-end:23px}
+.desktop[data-theme=graphite] .dock::before{content:"";position:absolute;z-index:-1;inset:56% 1px 0;border:1px solid #cfc2b294;border-radius:0 0 13px 13px;clip-path:polygon(18px 0,calc(100% - 18px) 0,100% 56%,100% 100%,0 100%,0 56%);background:linear-gradient(#8e8175,#3b3735 34%,#212023);box-shadow:inset 0 3px #d6c3ac30}
 .desktop[data-theme=graphite] .switcher{background:#29292e;border-color:#8c8990}
-.desktop[data-theme=graphite] .tile{transform:translateY(-3px)}
-.desktop[data-theme=graphite] .tile:hover,.desktop[data-theme=graphite] .tile:focus-visible{transform:translateY(-13px) scale(1.14)}
+.desktop[data-theme=graphite] .tile{transform:translateY(-5px)}
+.desktop[data-theme=graphite] .tile:hover,.desktop[data-theme=graphite] .tile:focus-visible{transform:translateY(-15px) scale(1.14)}
 .desktop[data-theme=porcelain] .dock,.desktop[data-theme=porcelain] .switcher{background:linear-gradient(#fff9f0,#d8cfd4);color:#181a30;border-color:#fff}
 .desktop[data-theme=minimal] .dock{border-color:transparent;background:transparent;box-shadow:none}
 .desktop[data-theme=minimal] .switcher{background:#222838;border-color:#6c7690}
@@ -136,7 +137,7 @@ footer .brand img{width:26px;height:26px}
     </div>
     <div class="choices">
       <button type="button" data-theme="glass" aria-pressed="true" data-he="זכוכית" data-en="Glass">זכוכית</button>
-      <button type="button" data-theme="graphite" aria-pressed="false" data-he="מדף גרפיט" data-en="Graphite shelf">מדף גרפיט</button>
+      <button type="button" data-theme="graphite" aria-pressed="false" data-he="מדף צף" data-en="Floating Shelf">מדף צף</button>
       <button type="button" data-theme="porcelain" aria-pressed="false" data-he="פורצלן" data-en="Porcelain">פורצלן</button>
       <button type="button" data-theme="minimal" aria-pressed="false" data-he="מינימלי" data-en="Minimal">מינימלי</button>
     </div>
